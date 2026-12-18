@@ -35,7 +35,7 @@ languages:
   [
     "native: Croatian/Serbian",
     "fluent: English",
-    "learning: Korean, German",
+    "learning: Korean",
   ]
 
 currently_learning: ["C++, Python, Rocket Propulsion and AWS"]
