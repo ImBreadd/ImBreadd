@@ -70,14 +70,4 @@ current_read_list:
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/openapi/openapi-original.svg" width="50"/>
 </p>
 
-
-
-<h2>Get in touch</h2>
-<p align="center">
-  <a href="mailto:imbreaddcareers@gmail.com">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg" width="50" alt="email"/>
-</a>
-
-</p>
-
-![Snake animation](https://github.com/ImBreadd/ImBreadd/blob/output/github-contribution-grid-snake.svg)
+Visit my website: https://imbreadd.github.io/portfolio/
