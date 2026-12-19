@@ -2,7 +2,7 @@
 <p align="center">.NET Developer · Full Stack · Based in the UK</p>
 
 <p align="center">
-  <a href="https://imbreadd.github.io/portfolio/live-projects.html"><code>Portfolio</code></a>
+  <a href="https://imbreadd.github.io/portfolio"><code>Portfolio</code></a>
 </p>
 
 ---
